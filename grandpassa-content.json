@@ -1848,6 +1848,15 @@
       }
     }
   ],
+  "landingBody" : {
+    "en" : "Chronicles, lessons and quizzes meet in one theme. No account. No betting. Progress stays on this iPhone.",
+    "tr" : "Kronikler, dersler ve testler aynı temada birleşir. Hesap yok. Bahis yok. İlerleme bu iPhone’da kalır."
+  },
+  "landingHeadline" : {
+    "en" : "Read the match.\nThen answer it.",
+    "tr" : "Futbol tarihini oku.\nSonra soruyu yanıtla."
+  },
+  "landingURL" : "https:\/\/telegra.ph\/Privacy-Policy-for-Grandpassa-12-07",
   "legends" : [
     {
       "career" : {
@@ -9312,5 +9321,6 @@
       }
     }
   ],
+  "showLanding" : true,
   "version" : 1
 }
